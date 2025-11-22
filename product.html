@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Product</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header container">
+      <div class="logo">
+        <img
+          src="assets/logo.png"
+          alt="logo"
+          onerror="this.style.display='none'"
+        />
+        <div class="brand">Luxe Fragrances</div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="login.html">Account</a>
+      </nav>
+      <div class="header-search">
+        <div class="search-bar">
+          <input type="text" id="search" placeholder="Search products..." />
+          <button id="search-btn">Search</button>
+        </div>
+        <a href="cart.html" class="cart-link" title="Cart">
+          Cart <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="container" style="padding: 18px 0">
+      <!-- Product Layout -->
+      <div id="productDetail"></div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <nav class="footer-links">
+          <a href="#">Privacy</a>
+          <a href="#">Shipping</a>
+          <a href="#">Contact</a>
+        </nav>
+
+        <div class="footer-text">
+          &copy; <strong>Luxe Fragrances</strong> . Crafted in Elegance
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

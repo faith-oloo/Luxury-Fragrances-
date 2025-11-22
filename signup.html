@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header container">
+      <div class="logo">
+        <img
+          src="assets/logo.png"
+          alt="logo"
+          onerror="this.style.display='none'"
+        />
+        <div class="brand">Luxe Fragrances</div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop</a>
+      </nav>
+      <div style="display: flex; gap: 12px">
+        <a href="cart.html">Cart <span class="cart-badge">0</span></a>
+      </div>
+    </header>
+
+    <main id="signup-page" class="auth-page fade-in">
+      <form id="signup-form" class="auth-card">
+        <h2>Create Account</h2>
+        <div class="success-message" id="signup-success"></div>
+
+        <input type="text" id="signup-name" placeholder="Full Name" required />
+        <div class="error-message" id="name-error"></div>
+
+        <input type="email" id="signup-email" placeholder="Email" required />
+        <div class="error-message" id="signup-email-error"></div>
+
+        <input
+          type="password"
+          id="signup-password"
+          placeholder="Password"
+          required
+        />
+        <div class="password-strength" id="password-strength">
+          <div class="password-strength-bar" id="password-strength-bar"></div>
+        </div>
+        <div class="error-message" id="signup-password-error"></div>
+
+        <input
+          type="password"
+          id="confirm-password"
+          placeholder="Confirm Password"
+          required
+        />
+        <div class="error-message" id="confirm-password-error"></div>
+
+        <button type="submit" class="btn-primary">Sign Up</button>
+        <p class="auth-switch">
+          Already have an account? <a href="#" id="show-login">Login</a>
+        </p>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <nav class="footer-links">
+          <a href="#">Privacy</a>
+          <a href="#">Shipping</a>
+          <a href="#">Contact</a>
+        </nav>
+
+        <div class="footer-text">
+          &copy; <strong>Luxe Fragrances</strong> . Crafted in Elegance
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+    <script src="js/auth.js" defer></script>
+  </body>
+</html>

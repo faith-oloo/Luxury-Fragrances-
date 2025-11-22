@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Checkout</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header container">
+      <div class="logo">
+        <img
+          src="assets/logo.png"
+          alt="logo"
+          onerror="this.style.display='none'"
+        />
+        <div class="brand">Luxe Fragrances</div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="login.html">Account</a>
+      </nav>
+      <div class="header-search">
+        <div class="search-bar">
+          <input type="text" id="search" placeholder="Search products..." />
+          <button id="search-btn">Search</button>
+        </div>
+        <a href="cart.html" class="cart-link" title="Cart">
+          Cart <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="container" style="padding: 18px 0">
+      <h2>Shipping & Payment</h2>
+      <form id="paymentForm" class="form">
+        <label for="ship_name">Full name</label>
+        <input id="ship_name" class="input" required />
+
+        <label for="ship_address">Address</label>
+        <input id="ship_address" class="input" required />
+
+        <label for="ship_city">City</label>
+        <input id="ship_city" class="input" required />
+
+        <hr />
+
+        <label for="card_name">Name on card</label>
+        <input id="card_name" class="input" required />
+
+        <label for="card_number">Card number</label>
+        <input
+          id="card_number"
+          class="input"
+          placeholder="4242 4242 4242 4242"
+          required
+        />
+
+        <label for="card_exp">Expiry (MM/YY)</label>
+        <input id="card_exp" class="input" required />
+
+        <label for="card_cvv">CVV</label>
+        <input id="card_cvv" class="input" required />
+
+        <button class="btn btn-primary" type="submit">Pay</button>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <nav class="footer-links">
+          <a href="#">Privacy</a>
+          <a href="#">Shipping</a>
+          <a href="#">Contact</a>
+        </nav>
+
+        <div class="footer-text">
+          &copy; <strong>Luxe Fragrances</strong> . Crafted in Elegance
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

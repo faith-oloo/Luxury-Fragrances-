@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Luxe Fragrances</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header container">
+      <div class="logo">
+        <img
+          src="assets/logo.png"
+          alt="logo"
+          onerror="this.style.display='none'"
+        />
+        <div class="brand">Luxe Fragrances</div>
+      </div>
+
+      <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="login.html">Account</a>
+      </div>
+
+      <div class="header-search">
+        <div class="search-bar">
+          <input type="text" id="search" placeholder="Search products..." />
+          <button id="search-btn">Search</button>
+        </div>
+        <a href="cart.html" class="cart-link" title="Cart">
+          Cart <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="left">
+          <h1>Luxury Scents. Crafted Elegance.</h1>
+          <p>
+            Discover a curated collection of fine fragrances soft, timeless, and
+            elegantly packaged.
+          </p>
+          <a class="btn btn-primary" href="products.html">Shop Now</a>
+        </div>
+        <div>
+          <img src="assets/hero-perfume.jpg" alt="Perfume hero" />
+        </div>
+      </section>
+
+      <h2 style="margin-top: 18px">Featured</h2>
+      <div id="featuredGrid" class="grid">
+        <!-- We'll use the products grid with JS -->
+      </div>
+
+      <h2 style="margin-top: 18px">Categories</h2>
+      <div style="display: flex; gap: 10px; margin-top: 10px">
+        <a class="btn btn-ghost" href="products.html?cat=Floral">Floral</a>
+        <a class="btn btn-ghost" href="products.html?cat=Fresh">Fresh</a>
+        <a class="btn btn-ghost" href="products.html?cat=Woody">Woody</a>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer-inner">
+        <nav class="footer-links">
+          <a href="#">Privacy</a>
+          <a href="#">Shipping</a>
+          <a href="#">Contact</a>
+        </nav>
+
+        <div class="footer-text">
+          &copy; <strong>Luxe Fragrances</strong> . Crafted in Elegance
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
